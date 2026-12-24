@@ -35,17 +35,17 @@
     "prepare": "bun run simple-git-hooks"
   },
   "dependencies": {
-    "@clack/prompts": "1.8.1"
+    "@clack/prompts": "1.9.0"
   },
   "devDependencies": {
-    "@types/bun": "1.4.2",
+    "@types/bun": "1.5.0",
     "bumpp": "12.3.0",
     "nano-staged": "1.0.2",
-    "oxfmt": "0.70.0",
-    "oxlint": "1.85.0",
-    "oxlint-tsgolint": "7.0.2003",
+    "oxfmt": "0.84.0",
+    "oxlint": "1.99.0",
+    "oxlint-tsgolint": "7.1.2000",
     "simple-git-hooks": "2.14.0",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "simple-git-hooks": {
     "pre-commit": "./node_modules/.bin/nano-staged"
